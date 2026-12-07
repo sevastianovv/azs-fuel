@@ -8,7 +8,7 @@
       "address": "Казань, Отрадная улица, 5а",
       "lat": 55.766203,
       "lng": 49.170023,
-      "last_transaction_at": "2026-12-06T19:36:21Z",
+      "last_transaction_at": "2026-12-07T02:16:32Z",
       "created_at": "2026-07-10T15:39:59.92579Z",
       "updated_at": "2026-12-06T19:09:13.267763Z",
       "has_shop": true,
@@ -57,13 +57,13 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "2956015536680221",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -77,7 +77,7 @@
       "address": "Казань, улица Карбышева, 68",
       "lat": 55.75218,
       "lng": 49.176585,
-      "last_transaction_at": "2026-12-06T20:49:51Z",
+      "last_transaction_at": "2026-12-07T01:48:09Z",
       "created_at": "2026-07-10T15:40:00.266865Z",
       "updated_at": "2026-12-06T19:09:13.7281Z",
       "has_shop": true,
@@ -126,7 +126,7 @@
     "status": "NOT_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -138,7 +138,7 @@
       "address": "Казань, Гвардейская улица, 54Б",
       "lat": 55.771599,
       "lng": 49.1746,
-      "last_transaction_at": "2026-12-06T21:03:25Z",
+      "last_transaction_at": "2026-12-06T23:53:33Z",
       "created_at": "2026-07-10T15:39:58.406314Z",
       "updated_at": "2026-12-06T19:09:19.88872Z",
       "has_shop": false,
@@ -213,25 +213,25 @@
         "station_id": "70000001051982121",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001051982121",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001051982121",
         "fuel_type": "DT",
         "price": 85,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001051982121",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -245,7 +245,7 @@
       "address": "Казань, улица Братьев Касимовых, 41 к1",
       "lat": 55.75706,
       "lng": 49.200839,
-      "last_transaction_at": "2026-12-05T07:29:03Z",
+      "last_transaction_at": "2026-12-06T21:51:27Z",
       "created_at": "2026-07-10T15:39:59.637992Z",
       "updated_at": "2026-12-06T19:09:15.540659Z",
       "has_shop": true,
@@ -306,7 +306,7 @@
       "address": "Казань, Гвардейская улица, 55Б",
       "lat": 55.773927,
       "lng": 49.175948,
-      "last_transaction_at": "2026-12-06T20:18:23Z",
+      "last_transaction_at": "2026-12-06T21:13:15Z",
       "created_at": "2026-07-10T15:39:59.981844Z",
       "updated_at": "2026-12-06T19:09:14.487373Z",
       "has_shop": true,
@@ -352,7 +352,7 @@
         "last_report_at": "2026-12-04T20:14:52Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
@@ -362,7 +362,7 @@
         "station_id": "2956015536646161",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:30Z"
       }
     ],
     "recent_reports": []
@@ -435,7 +435,7 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -468,7 +468,7 @@
       {
         "station_id": "2956015536662196",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 30,
         "reports_count": 59,
@@ -486,7 +486,7 @@
       {
         "station_id": "2956015536662196",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 30,
         "reports_count": 43,
@@ -503,19 +503,19 @@
         "station_id": "2956015536662196",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536662196",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536662196",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -621,7 +621,7 @@
       "address": "Казань, улица Аделя Кутуя, 116в",
       "lat": 55.778023,
       "lng": 49.188194,
-      "last_transaction_at": "2026-12-06T20:36:18Z",
+      "last_transaction_at": "2026-12-07T01:15:41Z",
       "created_at": "2026-07-10T15:39:58.233612Z",
       "updated_at": "2026-12-06T19:09:14.231073Z",
       "has_shop": false,
@@ -676,19 +676,19 @@
         "station_id": "2956015536551796",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536551796",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536551796",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -702,7 +702,7 @@
       "address": "Казань, улица Родины, 43Б",
       "lat": 55.769209,
       "lng": 49.209415,
-      "last_transaction_at": "2026-12-06T19:27:00Z",
+      "last_transaction_at": "2026-12-07T01:49:49Z",
       "created_at": "2026-07-10T15:39:58.694183Z",
       "updated_at": "2026-12-06T19:09:14.488322Z",
       "has_shop": false,
@@ -758,34 +758,34 @@
         "last_report_at": "2026-11-08T11:40:25Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536647766",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536647766",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536647766",
         "fuel_type": "DT",
         "price": 83.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536647766",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -799,7 +799,7 @@
       "address": "Казань, улица Родины, 45а",
       "lat": 55.767895,
       "lng": 49.211385,
-      "last_transaction_at": "2026-12-06T08:01:40Z",
+      "last_transaction_at": "2026-12-06T21:43:01Z",
       "created_at": "2026-07-10T15:39:59.464118Z",
       "updated_at": "2026-11-23T19:10:32.837239Z",
       "has_shop": false,
@@ -834,7 +834,7 @@
         "station_id": "70000001080070084",
         "fuel_type": "GAS",
         "price": 44.89,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       }
     ],
     "recent_reports": []
@@ -894,28 +894,28 @@
         "last_report_at": "2026-10-22T05:41:04Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536551808",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       },
       {
         "station_id": "2956015536551808",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       },
       {
         "station_id": "2956015536551808",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       }
     ],
     "recent_reports": []
@@ -989,7 +989,7 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -1030,13 +1030,13 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001067813757",
         "fuel_type": "GAS",
         "price": 46.99,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       }
     ],
     "recent_reports": []
@@ -1106,34 +1106,34 @@
         "last_report_at": "2026-10-16T22:14:50Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "2956015536595059",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536595059",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536595059",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536595059",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -1193,7 +1193,7 @@
         "last_report_at": "2026-11-30T16:53:19Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -1202,19 +1202,19 @@
         "station_id": "2956015536551604",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "2956015536551604",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "2956015536551604",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       }
     ],
     "recent_reports": []
@@ -1228,7 +1228,7 @@
       "address": "Казань, проспект Победы, 72г",
       "lat": 55.753409,
       "lng": 49.216022,
-      "last_transaction_at": "2026-12-06T20:47:33Z",
+      "last_transaction_at": "2026-12-07T02:20:34Z",
       "created_at": "2026-07-10T15:39:58.097094Z",
       "updated_at": "2026-12-06T19:09:14.483786Z",
       "has_shop": true,
@@ -1283,13 +1283,13 @@
         "station_id": "2956015536648077",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536648077",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       }
     ],
     "recent_reports": []
@@ -1303,7 +1303,7 @@
       "address": "Казань, улица Аделя Кутуя, 98",
       "lat": 55.782083,
       "lng": 49.187617,
-      "last_transaction_at": "2026-12-06T19:21:28Z",
+      "last_transaction_at": "2026-12-06T21:48:25Z",
       "created_at": "2026-07-10T15:39:58.584238Z",
       "updated_at": "2026-12-06T19:09:18.251013Z",
       "has_shop": true,
@@ -1325,7 +1325,7 @@
       {
         "station_id": "70000001017288210",
         "fuel_type": "AI_100",
-        "available": null,
+        "available": false,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 42,
@@ -1334,7 +1334,7 @@
       {
         "station_id": "70000001017288210",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 63,
@@ -1359,7 +1359,7 @@
         "last_report_at": "2026-12-03T16:08:21Z"
       }
     ],
-    "status": "PARTIALLY_AVAILABLE",
+    "status": "NOT_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -1433,31 +1433,31 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536647765",
         "fuel_type": "AI_98",
         "price": 99.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536647765",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536647765",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536647765",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       }
     ],
     "recent_reports": []
@@ -1618,7 +1618,7 @@
         "last_report_at": "2026-11-30T21:09:21Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -1627,13 +1627,13 @@
         "station_id": "2956015536688854",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536688854",
         "fuel_type": "DT",
         "price": 79.66,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       }
     ],
     "recent_reports": []
@@ -1686,7 +1686,7 @@
       {
         "station_id": "2956015536662208",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 78,
@@ -1703,19 +1703,19 @@
         "station_id": "2956015536662208",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536662208",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536662208",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -1729,7 +1729,7 @@
       "address": "Казань, Минская улица, 1а",
       "lat": 55.773548,
       "lng": 49.221332,
-      "last_transaction_at": "2026-12-06T20:44:59Z",
+      "last_transaction_at": "2026-12-07T01:59:14Z",
       "created_at": "2026-07-10T15:40:00.04675Z",
       "updated_at": "2026-12-06T19:09:16.729731Z",
       "has_shop": true,
@@ -1775,7 +1775,7 @@
         "last_report_at": "2026-12-04T14:34:16Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
@@ -1785,19 +1785,19 @@
         "station_id": "70000001036756400",
         "fuel_type": "AI_95",
         "price": 69.83,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "70000001036756400",
         "fuel_type": "AI_92",
         "price": 64.78,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "70000001036756400",
         "fuel_type": "DT",
         "price": 78.23,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -1811,7 +1811,7 @@
       "address": "Казань, 33-й военный городок, 7а",
       "lat": 55.738797,
       "lng": 49.161142,
-      "last_transaction_at": "2026-12-06T19:43:46Z",
+      "last_transaction_at": "2026-12-06T22:50:22Z",
       "created_at": "2026-07-10T15:39:59.529007Z",
       "updated_at": "2026-12-06T19:09:14.22419Z",
       "has_shop": true,
@@ -1867,7 +1867,7 @@
         "last_report_at": "2026-11-02T09:28:38Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -1876,13 +1876,13 @@
         "station_id": "2956015536530692",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536530692",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -1896,7 +1896,7 @@
       "address": "Казань, проспект Победы, 141Б",
       "lat": 55.779453,
       "lng": 49.217145,
-      "last_transaction_at": "2026-12-06T19:48:29Z",
+      "last_transaction_at": "2026-12-07T02:20:41Z",
       "created_at": "2026-07-10T15:40:00.715976Z",
       "updated_at": "2026-12-06T19:09:14.481901Z",
       "has_shop": true,
@@ -1965,25 +1965,25 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "2956015536648076",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536648076",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536648076",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -1997,7 +1997,7 @@
       "address": "Казань, Оренбургский тракт, 205",
       "lat": 55.733933,
       "lng": 49.184377,
-      "last_transaction_at": "2026-12-06T20:36:55Z",
+      "last_transaction_at": "2026-12-07T02:22:31Z",
       "created_at": "2026-07-10T15:39:59.02499Z",
       "updated_at": "2026-12-06T19:09:14.465764Z",
       "has_shop": true,
@@ -2053,7 +2053,7 @@
         "last_report_at": "2026-12-04T18:45:40Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -2062,13 +2062,13 @@
         "station_id": "2956015536648078",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536648078",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -2082,7 +2082,7 @@
       "address": "Казань, улица Марселя Салимжанова, 29",
       "lat": 55.774125,
       "lng": 49.138343,
-      "last_transaction_at": "2026-12-06T20:12:03Z",
+      "last_transaction_at": "2026-12-07T02:10:46Z",
       "created_at": "2026-07-10T15:39:59.88645Z",
       "updated_at": "2026-12-06T19:09:14.214496Z",
       "has_shop": true,
@@ -2147,25 +2147,25 @@
         "station_id": "2956015536551605",
         "fuel_type": "AI_98",
         "price": 99.9,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551605",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551605",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551605",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -2179,7 +2179,7 @@
       "address": "Казань, улица Юлиуса Фучика, 90Б",
       "lat": 55.764985,
       "lng": 49.232669,
-      "last_transaction_at": "2026-12-06T15:36:48Z",
+      "last_transaction_at": "2026-12-07T01:29:31Z",
       "created_at": "2026-07-10T15:39:59.654863Z",
       "updated_at": "2026-12-06T19:09:13.726871Z",
       "has_shop": true,
@@ -2260,7 +2260,7 @@
       "address": "Казань, Дубравная улица, 8а",
       "lat": 55.73838,
       "lng": 49.211556,
-      "last_transaction_at": "2026-12-06T20:24:13Z",
+      "last_transaction_at": "2026-12-07T01:52:51Z",
       "created_at": "2026-07-10T15:39:59.356497Z",
       "updated_at": "2026-12-06T19:09:14.230781Z",
       "has_shop": true,
@@ -2325,19 +2325,19 @@
         "station_id": "2956015536583499",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536583499",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536583499",
         "fuel_type": "DT",
         "price": 79.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -2463,7 +2463,7 @@
       "address": "Казань, Техническая улица, 27",
       "lat": 55.754854,
       "lng": 49.129971,
-      "last_transaction_at": "2026-12-06T19:57:47Z",
+      "last_transaction_at": "2026-12-07T01:52:28Z",
       "created_at": "2026-07-10T15:39:59.613135Z",
       "updated_at": "2026-12-06T19:09:20.032486Z",
       "has_shop": true,
@@ -2519,7 +2519,7 @@
         "last_report_at": "2026-09-16T15:36:08Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -2528,25 +2528,25 @@
         "station_id": "70000001056991930",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       },
       {
         "station_id": "70000001056991930",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       },
       {
         "station_id": "70000001056991930",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       },
       {
         "station_id": "70000001056991930",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       }
     ],
     "recent_reports": []
@@ -2631,7 +2631,7 @@
       "address": "Казань, улица Закиева, 12Б/2",
       "lat": 55.775453,
       "lng": 49.232312,
-      "last_transaction_at": "2026-12-06T20:39:37Z",
+      "last_transaction_at": "2026-12-06T22:24:44Z",
       "created_at": "2026-07-10T15:39:59.952758Z",
       "updated_at": "2026-12-06T19:09:16.725342Z",
       "has_shop": true,
@@ -2652,7 +2652,7 @@
       {
         "station_id": "70000001036232483",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 119,
@@ -2661,7 +2661,7 @@
       {
         "station_id": "70000001036232483",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 132,
@@ -2686,19 +2686,19 @@
         "station_id": "70000001036232483",
         "fuel_type": "AI_95",
         "price": 70.82,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001036232483",
         "fuel_type": "AI_92",
         "price": 65.74,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001036232483",
         "fuel_type": "DT",
         "price": 79.27,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -2712,7 +2712,7 @@
       "address": "Казань, Минская улица, 11/6",
       "lat": 55.772819,
       "lng": 49.234603,
-      "last_transaction_at": "2026-12-06T20:41:14Z",
+      "last_transaction_at": "2026-12-07T01:28:25Z",
       "created_at": "2026-07-10T15:39:58.612322Z",
       "updated_at": "2026-12-06T19:09:19.4337Z",
       "has_shop": true,
@@ -2747,7 +2747,7 @@
         "station_id": "70000001039627796",
         "fuel_type": "GAS",
         "price": 46.99,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -2761,7 +2761,7 @@
       "address": "Казань, Ноксинский спуск, 14Б",
       "lat": 55.768376,
       "lng": 49.237303,
-      "last_transaction_at": "2026-12-06T20:58:56Z",
+      "last_transaction_at": "2026-12-06T21:42:59Z",
       "created_at": "2026-07-10T15:39:58.679221Z",
       "updated_at": "2026-12-06T19:09:16.866014Z",
       "has_shop": false,
@@ -2817,34 +2817,34 @@
         "last_report_at": "2026-11-02T10:02:16Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015537248530",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015537248530",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015537248530",
         "fuel_type": "DT",
         "price": 85,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015537248530",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -2858,7 +2858,7 @@
       "address": "Казань, Техническая улица, 64а",
       "lat": 55.748244,
       "lng": 49.132978,
-      "last_transaction_at": "2026-12-06T18:47:27Z",
+      "last_transaction_at": "2026-12-06T21:32:51Z",
       "created_at": "2026-07-10T15:39:58.138008Z",
       "updated_at": "2026-12-06T19:09:13.255705Z",
       "has_shop": false,
@@ -2907,7 +2907,7 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -2919,7 +2919,7 @@
       "address": "Казань, Дубравная улица, 2а",
       "lat": 55.740148,
       "lng": 49.224918,
-      "last_transaction_at": "2026-12-06T20:55:36Z",
+      "last_transaction_at": "2026-12-07T02:17:19Z",
       "created_at": "2026-07-10T15:40:00.378392Z",
       "updated_at": "2026-12-06T19:09:14.226166Z",
       "has_shop": true,
@@ -2974,19 +2974,19 @@
         "station_id": "2956015536551798",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551798",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551798",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -3000,7 +3000,7 @@
       "address": "Казань, Техническая улица, 23",
       "lat": 55.747073,
       "lng": 49.13089,
-      "last_transaction_at": "2026-12-06T19:59:33Z",
+      "last_transaction_at": "2026-12-07T00:48:59Z",
       "created_at": "2026-07-10T15:39:59.153732Z",
       "updated_at": "2026-12-06T19:09:17.485738Z",
       "has_shop": true,
@@ -3060,7 +3060,7 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "recent_reports": []
   },
   {
@@ -3072,7 +3072,7 @@
       "address": "Казань, улица Николая Ершова, 25г",
       "lat": 55.793713,
       "lng": 49.165746,
-      "last_transaction_at": "2026-12-06T20:54:00Z",
+      "last_transaction_at": "2026-12-07T01:21:36Z",
       "created_at": "2026-07-10T15:40:00.021074Z",
       "updated_at": "2026-12-06T19:09:14.223921Z",
       "has_shop": true,
@@ -3121,25 +3121,25 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "2956015536551593",
         "fuel_type": "AI_98",
         "price": 99.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551593",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551593",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -3153,7 +3153,7 @@
       "address": "Казань, Оренбургский тракт, 144а",
       "lat": 55.728901,
       "lng": 49.19525,
-      "last_transaction_at": "2026-12-06T20:09:50Z",
+      "last_transaction_at": "2026-12-07T01:55:43Z",
       "created_at": "2026-07-10T15:39:58.765651Z",
       "updated_at": "2026-12-06T19:09:12.809305Z",
       "has_shop": true,
@@ -3212,31 +3212,31 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536467610",
         "fuel_type": "AI_98",
         "price": 99.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536467610",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536467610",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536467610",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -3250,7 +3250,7 @@
       "address": "Казань, улица Космонавтов, 48а",
       "lat": 55.794199,
       "lng": 49.199349,
-      "last_transaction_at": "2026-12-06T20:38:02Z",
+      "last_transaction_at": "2026-12-06T22:46:03Z",
       "created_at": "2026-07-10T15:39:58.053579Z",
       "updated_at": "2026-12-06T19:09:13.265208Z",
       "has_shop": true,
@@ -3321,7 +3321,7 @@
       "address": "Казань, Спартаковская улица, 8",
       "lat": 55.778907,
       "lng": 49.130889,
-      "last_transaction_at": "2026-12-06T20:42:13Z",
+      "last_transaction_at": "2026-12-06T21:09:41Z",
       "created_at": "2026-07-10T15:39:58.375477Z",
       "updated_at": "2026-12-06T19:09:13.255852Z",
       "has_shop": false,
@@ -3367,7 +3367,7 @@
         "last_report_at": "2026-12-04T14:26:57Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -3376,19 +3376,19 @@
         "station_id": "2956015536662193",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536662193",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536662193",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -3443,7 +3443,7 @@
       "address": "Казань, улица Комиссара Габишева, 30",
       "lat": 55.75053,
       "lng": 49.241658,
-      "last_transaction_at": "2026-12-06T20:41:27Z",
+      "last_transaction_at": "2026-12-07T00:08:19Z",
       "created_at": "2026-07-10T15:39:59.780666Z",
       "updated_at": "2026-12-06T19:09:13.253908Z",
       "has_shop": true,
@@ -3492,25 +3492,25 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536662190",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       },
       {
         "station_id": "2956015536662190",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       },
       {
         "station_id": "2956015536662190",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       }
     ],
     "recent_reports": []
@@ -3524,7 +3524,7 @@
       "address": "Казань, улица Сары Садыковой, 65",
       "lat": 55.769646,
       "lng": 49.122359,
-      "last_transaction_at": "2026-12-06T19:09:17Z",
+      "last_transaction_at": "2026-12-07T02:13:07Z",
       "created_at": "2026-07-10T15:40:00.122795Z",
       "updated_at": "2026-12-06T19:09:12.799406Z",
       "has_shop": true,
@@ -3585,7 +3585,7 @@
       "address": "Казань, улица Сары Садыковой, 63а",
       "lat": 55.770083,
       "lng": 49.121829,
-      "last_transaction_at": "2026-12-06T21:05:14Z",
+      "last_transaction_at": "2026-12-07T00:57:48Z",
       "created_at": "2026-07-10T15:39:59.502721Z",
       "updated_at": "2026-12-06T19:09:13.65153Z",
       "has_shop": true,
@@ -3626,7 +3626,7 @@
       "address": "Казань, улица Космонавтов, 59Б",
       "lat": 55.795242,
       "lng": 49.203867,
-      "last_transaction_at": "2026-12-06T20:22:29Z",
+      "last_transaction_at": "2026-12-06T22:12:36Z",
       "created_at": "2026-07-10T15:39:59.727965Z",
       "updated_at": "2026-12-06T19:09:18.254753Z",
       "has_shop": false,
@@ -3675,25 +3675,25 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001017222017",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001017222017",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001017222017",
         "fuel_type": "DT",
         "price": 83.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -3769,7 +3769,7 @@
       "address": "Казань, улица Академика Глушко, 8а",
       "lat": 55.78277,
       "lng": 49.23632,
-      "last_transaction_at": "2026-12-06T19:55:44Z",
+      "last_transaction_at": "2026-12-06T23:02:03Z",
       "created_at": "2026-07-10T15:39:59.805463Z",
       "updated_at": "2026-12-06T19:09:12.80342Z",
       "has_shop": true,
@@ -3815,7 +3815,7 @@
         "last_report_at": "2026-10-29T06:14:12Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "FROM_25_TO_50",
@@ -3824,19 +3824,19 @@
         "station_id": "2956015536467566",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536467566",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536467566",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       }
     ],
     "recent_reports": []
@@ -3875,16 +3875,16 @@
         "last_report_at": "2026-09-07T03:39:18Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
-    "closed_by_schedule": true,
+    "closed_by_schedule": false,
     "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001035380305",
         "fuel_type": "GAS",
         "price": 46.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       }
     ],
     "recent_reports": []
@@ -3929,7 +3929,7 @@
       {
         "station_id": "2956015536583242",
         "fuel_type": "AI_95",
-        "available": false,
+        "available": null,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 57,
@@ -3938,7 +3938,7 @@
       {
         "station_id": "2956015536583242",
         "fuel_type": "AI_92",
-        "available": false,
+        "available": null,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 65,
@@ -3954,7 +3954,7 @@
         "last_report_at": "2026-11-08T07:53:14Z"
       }
     ],
-    "status": "NOT_AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "FROM_25_TO_50",
@@ -3963,19 +3963,19 @@
         "station_id": "2956015536583242",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536583242",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536583242",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -4038,25 +4038,25 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536570982",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536570982",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536570982",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       }
     ],
     "recent_reports": []
@@ -4070,7 +4070,7 @@
       "address": "Казань, Тульская улица, 57а",
       "lat": 55.73305,
       "lng": 49.135911,
-      "last_transaction_at": "2026-12-06T18:24:12Z",
+      "last_transaction_at": "2026-12-07T01:28:30Z",
       "created_at": "2026-07-10T15:39:59.043994Z",
       "updated_at": "2026-12-06T19:09:15.68412Z",
       "has_shop": true,
@@ -4125,19 +4125,19 @@
         "station_id": "2956015536929288",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536929288",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536929288",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -4216,25 +4216,25 @@
         "station_id": "2956015536551569",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551569",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551569",
         "fuel_type": "DT",
         "price": 83.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551569",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -4248,7 +4248,7 @@
       "address": "Казань, проспект Победы, 155а",
       "lat": 55.798478,
       "lng": 49.21267,
-      "last_transaction_at": "2026-12-06T20:09:54Z",
+      "last_transaction_at": "2026-12-07T02:23:05Z",
       "created_at": "2026-07-10T15:39:59.139732Z",
       "updated_at": "2026-12-06T19:09:14.19364Z",
       "has_shop": true,
@@ -4318,37 +4318,37 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536551595",
         "fuel_type": "AI_98",
         "price": 99.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551595",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551595",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551595",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551595",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -4362,7 +4362,7 @@
       "address": "Казань, жилмассив Ферма 2, 90а",
       "lat": 55.721464,
       "lng": 49.172222,
-      "last_transaction_at": "2026-12-06T20:55:38Z",
+      "last_transaction_at": "2026-12-06T21:13:36Z",
       "created_at": "2026-07-10T15:40:00.701702Z",
       "updated_at": "2026-12-06T19:09:15.679537Z",
       "has_shop": false,
@@ -4408,22 +4408,22 @@
         "last_report_at": "2026-11-23T07:29:29Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536848904",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536848904",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       }
     ],
     "recent_reports": []
@@ -4478,7 +4478,7 @@
       "address": "Казань, Нэфис, 1а",
       "lat": 55.719308,
       "lng": 49.202021,
-      "last_transaction_at": "2026-12-06T20:47:28Z",
+      "last_transaction_at": "2026-12-07T02:22:04Z",
       "created_at": "2026-07-10T15:39:59.329803Z",
       "updated_at": "2026-12-06T19:09:14.222122Z",
       "has_shop": true,
@@ -4553,31 +4553,31 @@
         "station_id": "2956015536579443",
         "fuel_type": "AI_98",
         "price": 99.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536579443",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536579443",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536579443",
         "fuel_type": "DT",
         "price": 83.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536579443",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -4611,7 +4611,7 @@
       {
         "station_id": "2956015536763820",
         "fuel_type": "AI_95",
-        "available": true,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 125,
@@ -4629,14 +4629,14 @@
       {
         "station_id": "2956015536763820",
         "fuel_type": "DT",
-        "available": true,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 136,
         "last_report_at": "2026-11-26T07:23:30Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -4645,19 +4645,19 @@
         "station_id": "2956015536763820",
         "fuel_type": "AI_95",
         "price": 70.82,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536763820",
         "fuel_type": "AI_92",
         "price": 65.74,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536763820",
         "fuel_type": "DT",
         "price": 79.27,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -4671,7 +4671,7 @@
       "address": "Казань, проспект Победы, 214 к1",
       "lat": 55.804517,
       "lng": 49.207659,
-      "last_transaction_at": "2026-12-06T20:10:58Z",
+      "last_transaction_at": "2026-12-06T23:32:51Z",
       "created_at": "2026-07-10T15:39:58.667323Z",
       "updated_at": "2026-12-06T19:09:17.474102Z",
       "has_shop": true,
@@ -4798,23 +4798,23 @@
         "last_report_at": "2026-12-06T17:55:44Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "2956015536530687",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536530687",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -4854,7 +4854,7 @@
         "last_report_at": "2026-11-19T09:01:59Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -4863,7 +4863,7 @@
         "station_id": "70000001080070141",
         "fuel_type": "GAS",
         "price": 44.89,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       }
     ],
     "recent_reports": []
@@ -4877,7 +4877,7 @@
       "address": "Казань, улица Николая Столбова, 1/1",
       "lat": 55.78613,
       "lng": 49.112402,
-      "last_transaction_at": "2026-12-06T20:38:13Z",
+      "last_transaction_at": "2026-12-06T21:28:20Z",
       "created_at": "2026-07-10T15:39:58.027503Z",
       "updated_at": "2026-12-06T19:09:15.545679Z",
       "has_shop": true,
@@ -4937,7 +4937,7 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "NONE",
+    "queue_level": "UP_TO_25",
     "recent_reports": []
   },
   {
@@ -5010,25 +5010,25 @@
         "station_id": "2956015536848492",
         "fuel_type": "AI_95",
         "price": 69.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536848492",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536848492",
         "fuel_type": "DT",
         "price": 77,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536848492",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -5097,19 +5097,19 @@
         "station_id": "70000001019277205",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "70000001019277205",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "70000001019277205",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -5201,8 +5201,8 @@
     ],
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
-    "closed_by_schedule": true,
-    "queue_level": "UP_TO_25",
+    "closed_by_schedule": false,
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -5269,19 +5269,19 @@
         "station_id": "2956015536551606",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       },
       {
         "station_id": "2956015536551606",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       },
       {
         "station_id": "2956015536551606",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:32Z"
       }
     ],
     "recent_reports": []
@@ -5360,25 +5360,25 @@
         "station_id": "2956015536551599",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536551599",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536551599",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536551599",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       }
     ],
     "recent_reports": []
@@ -5392,7 +5392,7 @@
       "address": "Казань, Сибирский тракт, 36е",
       "lat": 55.817336,
       "lng": 49.180528,
-      "last_transaction_at": "2026-12-06T19:14:45Z",
+      "last_transaction_at": "2026-12-07T01:47:01Z",
       "created_at": "2026-07-10T15:40:00.318382Z",
       "updated_at": "2026-12-06T19:09:18.10004Z",
       "has_shop": true,
@@ -5413,7 +5413,7 @@
       {
         "station_id": "70000001037330249",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 119,
@@ -5422,7 +5422,7 @@
       {
         "station_id": "70000001037330249",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 143,
@@ -5441,25 +5441,25 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001037330249",
         "fuel_type": "AI_95",
         "price": 70.82,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "70000001037330249",
         "fuel_type": "AI_92",
         "price": 65.74,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "70000001037330249",
         "fuel_type": "DT",
         "price": 79.27,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -5554,7 +5554,7 @@
       {
         "station_id": "2956015536645172",
         "fuel_type": "AI_92",
-        "available": false,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 67,
@@ -5588,25 +5588,25 @@
         "station_id": "2956015536645172",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536645172",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536645172",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "2956015536645172",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       }
     ],
     "recent_reports": []
@@ -5691,7 +5691,7 @@
       "address": "Казань, улица Ташаяк, 4",
       "lat": 55.794346,
       "lng": 49.096345,
-      "last_transaction_at": "2026-12-06T20:39:24Z",
+      "last_transaction_at": "2026-12-06T21:30:17Z",
       "created_at": "2026-07-10T15:39:58.352732Z",
       "updated_at": "2026-12-06T19:09:23.614931Z",
       "has_shop": true,
@@ -5737,28 +5737,28 @@
         "last_report_at": "2026-10-26T15:26:35Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "FROM_25_TO_50",
     "prices": [
       {
         "station_id": "70000001099286750",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "70000001099286750",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "70000001099286750",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -5812,7 +5812,7 @@
       "address": "Казань, улица Фатыха Амирхана, 1д",
       "lat": 55.815612,
       "lng": 49.134568,
-      "last_transaction_at": "2026-12-06T19:38:44Z",
+      "last_transaction_at": "2026-12-06T21:18:14Z",
       "created_at": "2026-07-10T15:39:58.393287Z",
       "updated_at": "2026-12-06T19:09:16.738222Z",
       "has_shop": true,
@@ -5883,7 +5883,7 @@
       "address": "Казань, Сибирский тракт, 40а",
       "lat": 55.822453,
       "lng": 49.184679,
-      "last_transaction_at": "2026-12-06T20:00:47Z",
+      "last_transaction_at": "2026-12-06T23:13:54Z",
       "created_at": "2026-07-10T15:39:58.854842Z",
       "updated_at": "2026-12-06T19:09:13.269941Z",
       "has_shop": true,
@@ -5930,25 +5930,25 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536680589",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "2956015536680589",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "2956015536680589",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       }
     ],
     "recent_reports": []
@@ -6012,19 +6012,19 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536551597",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536551597",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       }
     ],
     "recent_reports": []
@@ -6144,28 +6144,28 @@
         "last_report_at": "2026-12-05T16:30:40Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001040206548",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       },
       {
         "station_id": "70000001040206548",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       },
       {
         "station_id": "70000001040206548",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       }
     ],
     "recent_reports": []
@@ -6199,7 +6199,7 @@
       {
         "station_id": "2956015536506518",
         "fuel_type": "AI_95",
-        "available": false,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 36,
@@ -6227,19 +6227,19 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536506518",
         "fuel_type": "AI_95",
         "price": 70.1,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536506518",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -6253,7 +6253,7 @@
       "address": "Казань, Чистопольская улица, 46а",
       "lat": 55.818827,
       "lng": 49.125583,
-      "last_transaction_at": "2026-12-06T20:23:25Z",
+      "last_transaction_at": "2026-12-07T00:28:25Z",
       "created_at": "2026-07-10T15:40:00.394065Z",
       "updated_at": "2026-12-06T19:09:21.092763Z",
       "has_shop": true,
@@ -6312,19 +6312,19 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "70000001064932813",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "70000001064932813",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -6338,7 +6338,7 @@
       "address": "Казань, проспект Ямашева, 94а к1",
       "lat": 55.827102,
       "lng": 49.151777,
-      "last_transaction_at": "2026-12-06T19:17:40Z",
+      "last_transaction_at": "2026-12-07T01:49:16Z",
       "created_at": "2026-07-10T15:40:00.032864Z",
       "updated_at": "2026-12-06T19:09:14.197826Z",
       "has_shop": true,
@@ -6399,6 +6399,20 @@
     "closed_by_schedule": false,
     "limit_liters": 40,
     "queue_level": "UP_TO_25",
+    "prices": [
+      {
+        "station_id": "2956015536530689",
+        "fuel_type": "AI_98",
+        "price": 99.99,
+        "updated_at": "2026-12-07T02:15:39Z"
+      },
+      {
+        "station_id": "2956015536530689",
+        "fuel_type": "AI_92",
+        "price": 65.9,
+        "updated_at": "2026-12-07T02:15:39Z"
+      }
+    ],
     "recent_reports": []
   },
   {
@@ -6410,7 +6424,7 @@
       "address": "Казань, улица Фатыха Амирхана, 21а",
       "lat": 55.824495,
       "lng": 49.132574,
-      "last_transaction_at": "2026-12-06T20:41:16Z",
+      "last_transaction_at": "2026-12-07T02:21:39Z",
       "created_at": "2026-07-10T15:39:59.236542Z",
       "updated_at": "2026-12-06T19:09:14.214476Z",
       "has_shop": true,
@@ -6476,13 +6490,13 @@
         "station_id": "2956015536530686",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536530686",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -6545,7 +6559,7 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -6557,7 +6571,7 @@
       "address": "Казань, Сибирский тракт, 44",
       "lat": 55.8324,
       "lng": 49.19358,
-      "last_transaction_at": "2026-12-06T17:37:14Z",
+      "last_transaction_at": "2026-12-07T00:48:41Z",
       "created_at": "2026-07-10T15:39:58.535114Z",
       "updated_at": "2026-12-06T19:09:14.199092Z",
       "has_shop": true,
@@ -6579,7 +6593,7 @@
       {
         "station_id": "2956015536593396",
         "fuel_type": "AI_98",
-        "available": false,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 40,
         "reports_count": 69,
@@ -6613,7 +6627,7 @@
         "last_report_at": "2026-12-06T21:08:03Z"
       }
     ],
-    "status": "NOT_AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
@@ -6650,7 +6664,7 @@
       {
         "station_id": "2956015536734687",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": false,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 113,
@@ -6668,7 +6682,7 @@
       {
         "station_id": "2956015536734687",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 103,
@@ -6684,19 +6698,19 @@
         "station_id": "2956015536734687",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536734687",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536734687",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -6710,7 +6724,7 @@
       "address": "Казань, Чистопольская улица, 9Б/1",
       "lat": 55.819948,
       "lng": 49.105814,
-      "last_transaction_at": "2026-12-06T20:53:07Z",
+      "last_transaction_at": "2026-12-06T22:26:50Z",
       "created_at": "2026-07-10T15:39:58.806937Z",
       "updated_at": "2026-12-06T19:09:14.214283Z",
       "has_shop": true,
@@ -6775,25 +6789,25 @@
         "station_id": "2956015536551802",
         "fuel_type": "AI_98",
         "price": 99.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551802",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551802",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536551802",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -6807,7 +6821,7 @@
       "address": "АЗС",
       "lat": 55.690785,
       "lng": 49.216521,
-      "last_transaction_at": "2026-12-06T20:43:49Z",
+      "last_transaction_at": "2026-12-07T00:53:55Z",
       "created_at": "2026-07-10T15:33:44.174393Z",
       "updated_at": "2026-12-06T19:09:18.09294Z",
       "has_shop": true,
@@ -6889,7 +6903,7 @@
       "address": "Казань, улица Гаврилова, 19",
       "lat": 55.834797,
       "lng": 49.160116,
-      "last_transaction_at": "2026-12-06T20:40:31Z",
+      "last_transaction_at": "2026-12-07T02:20:50Z",
       "created_at": "2026-07-10T15:40:00.680172Z",
       "updated_at": "2026-12-06T19:09:13.734416Z",
       "has_shop": true,
@@ -6948,7 +6962,7 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -7006,10 +7020,10 @@
         "last_report_at": "2026-11-30T17:33:20Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -7043,7 +7057,7 @@
       {
         "station_id": "70000001024499902",
         "fuel_type": "AI_100",
-        "available": false,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 140,
@@ -7052,7 +7066,7 @@
       {
         "station_id": "70000001024499902",
         "fuel_type": "AI_95",
-        "available": false,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 191,
@@ -7061,7 +7075,7 @@
       {
         "station_id": "70000001024499902",
         "fuel_type": "AI_92",
-        "available": false,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 203,
@@ -7080,7 +7094,7 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -7138,7 +7152,7 @@
         "last_report_at": "2026-11-12T07:31:29Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -7147,19 +7161,19 @@
         "station_id": "2956015536551799",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536551799",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536551799",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -7173,7 +7187,7 @@
       "address": "Казань, улица Мулланура Вахитова, 6а",
       "lat": 55.813936,
       "lng": 49.084718,
-      "last_transaction_at": "2026-12-06T20:49:49Z",
+      "last_transaction_at": "2026-12-07T02:16:32Z",
       "created_at": "2026-07-10T15:40:00.633689Z",
       "updated_at": "2026-12-06T19:09:14.456224Z",
       "has_shop": true,
@@ -7229,7 +7243,7 @@
         "last_report_at": "2026-12-04T22:51:01Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -7238,13 +7252,13 @@
         "station_id": "2956015536647009",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536647009",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:23Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -7258,7 +7272,7 @@
       "address": "Казань, улица Гаврилова, 30д",
       "lat": 55.836792,
       "lng": 49.160045,
-      "last_transaction_at": "2026-12-06T16:55:37Z",
+      "last_transaction_at": "2026-12-07T02:12:07Z",
       "created_at": "2026-07-10T15:39:59.696948Z",
       "updated_at": "2026-12-06T19:09:15.667299Z",
       "has_shop": false,
@@ -7324,13 +7338,13 @@
         "station_id": "2956015537044333",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015537044333",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -7379,7 +7393,7 @@
         "station_id": "70000001031653474",
         "fuel_type": "GAS",
         "price": 46.99,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -7393,7 +7407,7 @@
       "address": "Казань, улица Краснококшайская, 29а",
       "lat": 55.807295,
       "lng": 49.074496,
-      "last_transaction_at": "2026-12-06T19:22:33Z",
+      "last_transaction_at": "2026-12-07T00:54:18Z",
       "created_at": "2026-07-10T15:39:58.706928Z",
       "updated_at": "2026-12-06T19:09:13.843676Z",
       "has_shop": true,
@@ -7442,19 +7456,19 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001025899244",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001025899244",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -7468,7 +7482,7 @@
       "address": "Казань, улица Адоратского, 24",
       "lat": 55.835421,
       "lng": 49.148626,
-      "last_transaction_at": "2026-12-06T19:59:59Z",
+      "last_transaction_at": "2026-12-06T21:32:26Z",
       "created_at": "2026-07-10T15:40:00.439167Z",
       "updated_at": "2026-12-06T19:09:13.257386Z",
       "has_shop": true,
@@ -7504,7 +7518,7 @@
         "last_report_at": "2026-10-24T20:49:49Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -7513,13 +7527,13 @@
         "station_id": "2956015536662191",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536662191",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -7550,7 +7564,7 @@
     "fuel_statuses": null,
     "status": "NO_DATA",
     "closed": false,
-    "closed_by_schedule": true,
+    "closed_by_schedule": false,
     "queue_level": "NONE",
     "recent_reports": []
   },
@@ -7563,7 +7577,7 @@
       "address": "Казань, улица Декабристов, 81Б к1",
       "lat": 55.819208,
       "lng": 49.09304,
-      "last_transaction_at": "2026-12-06T21:03:35Z",
+      "last_transaction_at": "2026-12-07T00:29:19Z",
       "created_at": "2026-07-10T15:39:59.193923Z",
       "updated_at": "2026-12-06T19:09:17.498333Z",
       "has_shop": true,
@@ -7629,19 +7643,19 @@
         "station_id": "70000001033573410",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "70000001033573410",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "70000001033573410",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       }
     ],
     "recent_reports": []
@@ -7709,19 +7723,19 @@
         "station_id": "2956015536551596",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536551596",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536551596",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -7770,7 +7784,7 @@
         "station_id": "70000001080070130",
         "fuel_type": "GAS",
         "price": 44.89,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       }
     ],
     "recent_reports": []
@@ -7784,7 +7798,7 @@
       "address": "Казань, проспект Ямашева, 29а",
       "lat": 55.827788,
       "lng": 49.109519,
-      "last_transaction_at": "2026-12-06T20:30:42Z",
+      "last_transaction_at": "2026-12-06T23:10:47Z",
       "created_at": "2026-07-10T15:39:59.62573Z",
       "updated_at": "2026-12-06T19:09:14.205938Z",
       "has_shop": true,
@@ -7849,25 +7863,25 @@
         "station_id": "2956015536574837",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:28Z"
       },
       {
         "station_id": "2956015536574837",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:28Z"
       },
       {
         "station_id": "2956015536574837",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:28Z"
       },
       {
         "station_id": "2956015536574837",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:28Z"
       }
     ],
     "recent_reports": []
@@ -7991,25 +8005,25 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001057560145",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:30Z"
       },
       {
         "station_id": "70000001057560145",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:30Z"
       },
       {
         "station_id": "70000001057560145",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:30Z"
       }
     ],
     "recent_reports": []
@@ -8023,7 +8037,7 @@
       "address": "Казань, улица Мусина, 10а",
       "lat": 55.832851,
       "lng": 49.120298,
-      "last_transaction_at": "2026-12-06T16:36:41Z",
+      "last_transaction_at": "2026-12-07T00:49:35Z",
       "created_at": "2026-07-10T15:39:58.572109Z",
       "updated_at": "2026-12-06T19:09:16.814705Z",
       "has_shop": true,
@@ -8141,7 +8155,7 @@
         "last_report_at": "2026-10-18T15:07:33Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -8150,19 +8164,19 @@
         "station_id": "2956015536777362",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       },
       {
         "station_id": "2956015536777362",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       },
       {
         "station_id": "2956015536777362",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       }
     ],
     "recent_reports": []
@@ -8206,7 +8220,7 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -8240,7 +8254,7 @@
       {
         "station_id": "2956015536647767",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": false,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 125,
@@ -8249,7 +8263,7 @@
       {
         "station_id": "2956015536647767",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": false,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 107,
@@ -8258,7 +8272,7 @@
       {
         "station_id": "2956015536647767",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 116,
@@ -8284,25 +8298,25 @@
         "station_id": "2956015536647767",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536647767",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536647767",
         "fuel_type": "DT",
         "price": 83.9,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536647767",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -8316,7 +8330,7 @@
       "address": "Казань, улица Маршала Чуйкова, 6а",
       "lat": 55.835646,
       "lng": 49.107584,
-      "last_transaction_at": "2026-12-06T20:35:36Z",
+      "last_transaction_at": "2026-12-06T21:06:12Z",
       "created_at": "2026-07-10T15:40:00.619286Z",
       "updated_at": "2026-12-06T19:09:14.209072Z",
       "has_shop": false,
@@ -8362,29 +8376,29 @@
         "last_report_at": "2026-11-27T16:41:28Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536551602",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536551602",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536551602",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -8467,37 +8481,37 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001043883746",
         "fuel_type": "AI_100",
         "price": 109,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001043883746",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001043883746",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001043883746",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001043883746",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -8511,7 +8525,7 @@
       "address": "Казань, улица Краснококшайская, 142",
       "lat": 55.817192,
       "lng": 49.065287,
-      "last_transaction_at": "2026-12-06T21:01:00Z",
+      "last_transaction_at": "2026-12-07T02:09:28Z",
       "created_at": "2026-07-10T15:39:58.041365Z",
       "updated_at": "2026-12-06T19:09:18.10162Z",
       "has_shop": true,
@@ -8533,28 +8547,28 @@
         "station_id": "70000001038012968",
         "fuel_type": "AI_95",
         "available": true,
-        "queue_level": "UP_TO_25",
+        "queue_level": "NONE",
         "limit_liters": 0,
-        "reports_count": 312,
-        "last_report_at": "2026-12-04T11:19:31Z"
+        "reports_count": 313,
+        "last_report_at": "2026-12-06T21:41:16Z"
       },
       {
         "station_id": "70000001038012968",
         "fuel_type": "AI_92",
         "available": true,
-        "queue_level": "UP_TO_25",
+        "queue_level": "NONE",
         "limit_liters": 0,
-        "reports_count": 346,
-        "last_report_at": "2026-12-04T11:19:31Z"
+        "reports_count": 347,
+        "last_report_at": "2026-12-06T21:41:16Z"
       },
       {
         "station_id": "70000001038012968",
         "fuel_type": "DT",
-        "available": true,
-        "queue_level": "UP_TO_25",
+        "available": null,
+        "queue_level": "NONE",
         "limit_liters": 0,
-        "reports_count": 308,
-        "last_report_at": "2026-11-27T15:17:20Z"
+        "reports_count": 309,
+        "last_report_at": "2026-12-06T21:41:16Z"
       }
     ],
     "status": "AVAILABLE",
@@ -8674,7 +8688,7 @@
       {
         "station_id": "2956015536664725",
         "fuel_type": "AI_92",
-        "available": false,
+        "available": null,
         "queue_level": "UP_TO_25",
         "limit_liters": 40,
         "reports_count": 82,
@@ -8703,31 +8717,31 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536664725",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536664725",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536664725",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536664725",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -8741,7 +8755,7 @@
       "address": "Казань, улица Батыршина, 55а",
       "lat": 55.821013,
       "lng": 49.066753,
-      "last_transaction_at": "2026-12-06T20:02:53Z",
+      "last_transaction_at": "2026-12-07T02:23:32Z",
       "created_at": "2026-07-10T15:39:58.47017Z",
       "updated_at": "2026-12-06T19:09:14.485174Z",
       "has_shop": true,
@@ -8816,19 +8830,19 @@
         "station_id": "2956015536648074",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536648074",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536648074",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -8903,7 +8917,7 @@
       {
         "station_id": "2956015536551800",
         "fuel_type": "AI_95",
-        "available": false,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 62,
@@ -8921,35 +8935,35 @@
       {
         "station_id": "2956015536551800",
         "fuel_type": "DT",
-        "available": false,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 35,
         "last_report_at": "2026-10-16T04:21:06Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536551800",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536551800",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536551800",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T20:15:23Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -8963,7 +8977,7 @@
       "address": "Казань, М-7 830 километр, 4",
       "lat": 55.79011,
       "lng": 49.337058,
-      "last_transaction_at": "2026-12-06T18:18:06Z",
+      "last_transaction_at": "2026-12-07T00:00:57Z",
       "created_at": "2026-07-10T15:40:00.348292Z",
       "updated_at": "2026-11-19T19:06:24.550641Z",
       "has_shop": false,
@@ -8988,7 +9002,7 @@
         "last_report_at": "2026-09-08T21:09:09Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -9120,19 +9134,19 @@
         "station_id": "2956015536856287",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536856287",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536856287",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -9146,7 +9160,7 @@
       "address": "Казань, М-7 830 километр, 1",
       "lat": 55.79404,
       "lng": 49.340425,
-      "last_transaction_at": "2026-12-06T18:47:34Z",
+      "last_transaction_at": "2026-12-06T22:51:23Z",
       "created_at": "2026-07-10T15:39:58.248465Z",
       "updated_at": "2026-12-06T19:09:13.269369Z",
       "has_shop": true,
@@ -9232,25 +9246,25 @@
         "station_id": "2956015536689117",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-06T22:15:31Z"
       },
       {
         "station_id": "2956015536689117",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-06T22:15:31Z"
       },
       {
         "station_id": "2956015536689117",
         "fuel_type": "DT",
         "price": 79.66,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-06T22:15:31Z"
       },
       {
         "station_id": "2956015536689117",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-06T22:15:31Z"
       }
     ],
     "recent_reports": []
@@ -9264,7 +9278,7 @@
       "address": "Казань, Михаила Миля, 1Б",
       "lat": 55.85261,
       "lng": 49.129611,
-      "last_transaction_at": "2026-12-06T21:01:55Z",
+      "last_transaction_at": "2026-12-07T02:10:10Z",
       "created_at": "2026-07-10T15:39:58.190568Z",
       "updated_at": "2026-12-06T19:09:15.66534Z",
       "has_shop": true,
@@ -9323,31 +9337,31 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536816807",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       },
       {
         "station_id": "2956015536816807",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       },
       {
         "station_id": "2956015536816807",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       },
       {
         "station_id": "2956015536816807",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       }
     ],
     "recent_reports": []
@@ -9361,7 +9375,7 @@
       "address": "Казань, улица Воровского, 83",
       "lat": 55.84389,
       "lng": 49.094674,
-      "last_transaction_at": "2026-12-06T20:06:58Z",
+      "last_transaction_at": "2026-12-07T02:19:03Z",
       "created_at": "2026-07-10T15:40:00.518095Z",
       "updated_at": "2026-12-06T19:09:13.280995Z",
       "has_shop": false,
@@ -9411,25 +9425,25 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536723254",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:30Z"
       },
       {
         "station_id": "2956015536723254",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:30Z"
       },
       {
         "station_id": "2956015536723254",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:30Z"
       }
     ],
     "recent_reports": []
@@ -9499,28 +9513,28 @@
         "last_report_at": "2026-11-30T17:27:09Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536467719",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "2956015536467719",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "2956015536467719",
         "fuel_type": "DT",
         "price": 79.66,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       }
     ],
     "recent_reports": []
@@ -9592,7 +9606,7 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "recent_reports": []
   },
   {
@@ -9604,7 +9618,7 @@
       "address": "Казань, М-7 829 километр, 2",
       "lat": 55.806612,
       "lng": 49.3439,
-      "last_transaction_at": "2026-12-06T19:42:19Z",
+      "last_transaction_at": "2026-12-07T02:08:22Z",
       "created_at": "2026-07-10T15:39:58.299692Z",
       "updated_at": "2026-12-06T19:09:18.245514Z",
       "has_shop": true,
@@ -9663,7 +9677,7 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "NONE",
+    "queue_level": "UP_TO_25",
     "recent_reports": []
   },
   {
@@ -9715,7 +9729,7 @@
       {
         "station_id": "2956015536530688",
         "fuel_type": "AI_92",
-        "available": true,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 141,
@@ -9735,31 +9749,31 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536530688",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536530688",
         "fuel_type": "AI_95",
         "price": 70.1,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536530688",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536530688",
         "fuel_type": "DT",
         "price": 79.66,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       }
     ],
     "recent_reports": []
@@ -9773,7 +9787,7 @@
       "address": "Куюки (Богородское СП, Пестречинский район), Овражная улица, 105а",
       "lat": 55.715617,
       "lng": 49.343342,
-      "last_transaction_at": "2026-12-06T21:03:08Z",
+      "last_transaction_at": "2026-12-07T01:56:00Z",
       "created_at": "2026-07-10T15:36:11.332282Z",
       "updated_at": "2026-11-19T19:06:16.184252Z",
       "has_shop": true,
@@ -9794,7 +9808,7 @@
       {
         "station_id": "70000001080141269",
         "fuel_type": "AI_95",
-        "available": false,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 32,
@@ -9803,7 +9817,7 @@
       {
         "station_id": "70000001080141269",
         "fuel_type": "AI_92",
-        "available": false,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 32,
@@ -9812,14 +9826,14 @@
       {
         "station_id": "70000001080141269",
         "fuel_type": "DT",
-        "available": false,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 24,
         "last_report_at": "2026-12-06T15:58:24Z"
       }
     ],
-    "status": "NOT_AVAILABLE",
+    "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -9834,7 +9848,7 @@
       "address": "Столбище (Столбищенское СП, Лаишевский район), Советская улица, 2в к1",
       "lat": 55.661354,
       "lng": 49.217945,
-      "last_transaction_at": "2026-12-06T19:53:18Z",
+      "last_transaction_at": "2026-12-06T21:46:13Z",
       "created_at": "2026-07-10T15:35:07.31759Z",
       "updated_at": "2026-12-06T19:09:23.61063Z",
       "has_shop": false,
@@ -9879,28 +9893,28 @@
         "last_report_at": "2026-11-27T17:20:03Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001099680215",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001099680215",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "70000001099680215",
         "fuel_type": "DT",
         "price": 79.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -10022,7 +10036,7 @@
         "last_report_at": "2026-10-05T08:37:20Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
@@ -10032,19 +10046,19 @@
         "station_id": "2956015536662189",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536662189",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536662189",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       }
     ],
     "recent_reports": []
@@ -10128,25 +10142,25 @@
         "station_id": "70000001100330190",
         "fuel_type": "AI_95",
         "price": 69.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "70000001100330190",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "70000001100330190",
         "fuel_type": "DT",
         "price": 74,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "70000001100330190",
         "fuel_type": "GAS",
         "price": 43.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -10160,7 +10174,7 @@
       "address": "Казань, АЗС",
       "lat": 55.757029,
       "lng": 49.373383,
-      "last_transaction_at": "2026-12-06T19:50:30Z",
+      "last_transaction_at": "2026-12-07T00:35:48Z",
       "created_at": "2026-07-10T15:40:00.167008Z",
       "updated_at": "2026-12-06T19:09:27.083464Z",
       "has_shop": true,
@@ -10219,7 +10233,7 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "70000001103422992",
@@ -10314,25 +10328,25 @@
         "station_id": "70000001024870008",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "70000001024870008",
         "fuel_type": "AI_95",
         "price": 70.1,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "70000001024870008",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       },
       {
         "station_id": "70000001024870008",
         "fuel_type": "DT",
         "price": 79.66,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:33Z"
       }
     ],
     "recent_reports": []
@@ -10346,7 +10360,7 @@
       "address": "Казань, улица Дементьева, 34",
       "lat": 55.86109,
       "lng": 49.105761,
-      "last_transaction_at": "2026-12-06T18:23:17Z",
+      "last_transaction_at": "2026-12-06T21:45:46Z",
       "created_at": "2026-07-10T15:39:59.423526Z",
       "updated_at": "2026-12-06T19:09:14.214609Z",
       "has_shop": false,
@@ -10401,19 +10415,19 @@
         "station_id": "2956015536551603",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536551603",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536551603",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -10466,7 +10480,7 @@
       {
         "station_id": "70000001019201531",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 30,
         "reports_count": 82,
@@ -10477,25 +10491,25 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001019201531",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "70000001019201531",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "70000001019201531",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -10530,7 +10544,7 @@
       {
         "station_id": "2956015536828702",
         "fuel_type": "AI_95",
-        "available": false,
+        "available": true,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 141,
@@ -10539,7 +10553,7 @@
       {
         "station_id": "2956015536828702",
         "fuel_type": "AI_92",
-        "available": false,
+        "available": true,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 155,
@@ -10555,7 +10569,7 @@
         "last_report_at": "2026-12-06T21:07:31Z"
       }
     ],
-    "status": "NOT_AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -10564,7 +10578,7 @@
         "station_id": "2956015536828702",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -10637,7 +10651,7 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -10649,7 +10663,7 @@
       "address": "Казань, Горьковское шоссе, 46",
       "lat": 55.827889,
       "lng": 49.022306,
-      "last_transaction_at": "2026-12-06T19:38:48Z",
+      "last_transaction_at": "2026-12-07T02:04:59Z",
       "created_at": "2026-07-10T15:39:59.938952Z",
       "updated_at": "2026-12-06T19:09:14.216621Z",
       "has_shop": true,
@@ -10725,31 +10739,31 @@
         "station_id": "2956015536551594",
         "fuel_type": "AI_98",
         "price": 99.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536551594",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536551594",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536551594",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536551594",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       }
     ],
     "recent_reports": []
@@ -10763,7 +10777,7 @@
       "address": "Казань, Тэцевская улица, 25Б",
       "lat": 55.848633,
       "lng": 49.054915,
-      "last_transaction_at": "2026-12-06T20:51:22Z",
+      "last_transaction_at": "2026-12-07T01:59:12Z",
       "created_at": "2026-07-10T15:39:58.996548Z",
       "updated_at": "2026-12-05T19:04:28.224069Z",
       "has_shop": false,
@@ -10829,7 +10843,7 @@
         "last_report_at": "2026-11-20T09:10:23Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -10838,25 +10852,25 @@
         "station_id": "2956015536848493",
         "fuel_type": "AI_95",
         "price": 69.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536848493",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536848493",
         "fuel_type": "DT",
         "price": 77,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536848493",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -10870,7 +10884,7 @@
       "address": "Казань, Горьковское шоссе, 55д",
       "lat": 55.827047,
       "lng": 49.019196,
-      "last_transaction_at": "2026-12-06T20:12:41Z",
+      "last_transaction_at": "2026-12-07T02:07:57Z",
       "created_at": "2026-07-10T15:39:59.30249Z",
       "updated_at": "2026-12-06T19:09:14.459367Z",
       "has_shop": true,
@@ -10916,7 +10930,7 @@
         "last_report_at": "2026-10-29T12:31:29Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -10925,19 +10939,19 @@
         "station_id": "2956015536647764",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536647764",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "2956015536647764",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       }
     ],
     "recent_reports": []
@@ -10951,7 +10965,7 @@
       "address": "Казань, Оренбургский тракт, АЗС",
       "lat": 55.664781,
       "lng": 49.290636,
-      "last_transaction_at": "2026-12-06T20:08:58Z",
+      "last_transaction_at": "2026-12-07T02:13:03Z",
       "created_at": "2026-07-10T15:40:00.1923Z",
       "updated_at": "2026-12-06T19:09:14.48282Z",
       "has_shop": true,
@@ -11016,19 +11030,19 @@
         "station_id": "2956015536646179",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536646179",
         "fuel_type": "DT",
         "price": 79.66,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536646179",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:26Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -11173,7 +11187,7 @@
       "address": "Казань, улица Лукина, 48Б",
       "lat": 55.868217,
       "lng": 49.095069,
-      "last_transaction_at": "2026-12-06T20:37:34Z",
+      "last_transaction_at": "2026-12-07T01:44:56Z",
       "created_at": "2026-07-10T15:40:00.108594Z",
       "updated_at": "2026-12-06T19:09:13.267082Z",
       "has_shop": true,
@@ -11222,25 +11236,25 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536662188",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536662188",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015536662188",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:25Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -11299,7 +11313,7 @@
         "last_report_at": "2026-11-19T08:22:32Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
@@ -11309,13 +11323,13 @@
         "station_id": "2956015536644065",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       },
       {
         "station_id": "2956015536644065",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       }
     ],
     "recent_reports": []
@@ -11372,10 +11386,10 @@
         "last_report_at": "2026-11-19T22:35:43Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "recent_reports": []
   },
   {
@@ -11427,7 +11441,7 @@
       "address": "Казань, улица Азина, 101а",
       "lat": 55.876099,
       "lng": 49.251653,
-      "last_transaction_at": "2026-12-06T18:51:05Z",
+      "last_transaction_at": "2026-12-07T02:24:27Z",
       "created_at": "2026-07-10T15:39:58.751293Z",
       "updated_at": "2026-12-06T19:09:14.475349Z",
       "has_shop": true,
@@ -11492,13 +11506,13 @@
         "station_id": "2956015536647010",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "2956015536647010",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -11558,7 +11572,7 @@
         "last_report_at": "2026-10-14T03:38:48Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -11634,7 +11648,7 @@
       "address": "Высокая Гора (Высокогорское СП, Высокогорский район), М-7 818 километр, 3",
       "lat": 55.868178,
       "lng": 49.300247,
-      "last_transaction_at": "2026-12-06T19:39:58Z",
+      "last_transaction_at": "2026-12-06T22:29:56Z",
       "created_at": "2026-07-10T15:36:48.400588Z",
       "updated_at": "2026-12-06T19:09:18.269877Z",
       "has_shop": true,
@@ -11704,7 +11718,7 @@
       "address": "Кощаково (Кощаковское СП, Пестречинский район), Комсомольская улица, 1л",
       "lat": 55.803483,
       "lng": 49.393078,
-      "last_transaction_at": "2026-12-06T20:25:01Z",
+      "last_transaction_at": "2026-12-06T23:21:36Z",
       "created_at": "2026-07-10T15:34:13.739153Z",
       "updated_at": "2026-12-06T19:09:21.080987Z",
       "has_shop": true,
@@ -11726,7 +11740,7 @@
       {
         "station_id": "70000001064204089",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 32,
@@ -11735,7 +11749,7 @@
       {
         "station_id": "70000001064204089",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 38,
@@ -11744,7 +11758,7 @@
       {
         "station_id": "70000001064204089",
         "fuel_type": "DT",
-        "available": null,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 62,
@@ -11763,7 +11777,7 @@
     "status": "AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "NONE",
+    "queue_level": "UP_TO_25",
     "recent_reports": []
   },
   {
@@ -11796,7 +11810,7 @@
       {
         "station_id": "70000001017194750",
         "fuel_type": "AI_95",
-        "available": false,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 30,
         "reports_count": 60,
@@ -11814,7 +11828,7 @@
       {
         "station_id": "70000001017194750",
         "fuel_type": "DT",
-        "available": false,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 77,
@@ -11837,7 +11851,7 @@
       "address": "Песчаные Ковали (Песчано-Ковалинское СП, Лаишевский район), Октябрьская улица, АЗС",
       "lat": 55.63325,
       "lng": 49.130365,
-      "last_transaction_at": "2026-12-06T20:18:54Z",
+      "last_transaction_at": "2026-12-07T01:28:42Z",
       "created_at": "2026-07-10T15:39:20.335544Z",
       "updated_at": "2026-12-06T19:09:14.48338Z",
       "has_shop": true,
@@ -11877,7 +11891,7 @@
       {
         "station_id": "2956015536656305",
         "fuel_type": "DT",
-        "available": true,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 141,
@@ -11893,7 +11907,7 @@
         "last_report_at": "2026-12-05T21:56:01Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "UP_TO_25",
@@ -11902,13 +11916,13 @@
         "station_id": "2956015536656305",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536656305",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       }
     ],
     "recent_reports": []
@@ -11975,7 +11989,7 @@
       {
         "station_id": "2956015536551601",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": false,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 36,
@@ -11993,7 +12007,7 @@
       {
         "station_id": "2956015536551601",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 26,
@@ -12019,25 +12033,25 @@
         "station_id": "2956015536551601",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536551601",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536551601",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "2956015536551601",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -12085,7 +12099,7 @@
         "station_id": "2956016537017486",
         "fuel_type": "GAS",
         "price": 45.99,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -12181,7 +12195,7 @@
       {
         "station_id": "70000001025049922",
         "fuel_type": "AI_95",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 57,
@@ -12190,7 +12204,7 @@
       {
         "station_id": "70000001025049922",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 66,
@@ -12199,7 +12213,7 @@
       {
         "station_id": "70000001025049922",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 69,
@@ -12215,7 +12229,7 @@
         "last_report_at": "2026-10-09T14:21:36Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -12224,25 +12238,25 @@
         "station_id": "70000001025049922",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "70000001025049922",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "70000001025049922",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "70000001025049922",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       }
     ],
     "recent_reports": []
@@ -12286,7 +12300,7 @@
       {
         "station_id": "70000001017194605",
         "fuel_type": "AI_92",
-        "available": true,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 40,
         "reports_count": 39,
@@ -12302,29 +12316,29 @@
         "last_report_at": "2026-12-05T17:34:08Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "70000001017194605",
         "fuel_type": "AI_95",
         "price": 70.8,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "70000001017194605",
         "fuel_type": "AI_92",
         "price": 65.95,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       },
       {
         "station_id": "70000001017194605",
         "fuel_type": "DT",
         "price": 80.1,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:31Z"
       }
     ],
     "recent_reports": []
@@ -12376,7 +12390,7 @@
       {
         "station_id": "70000001022055324",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "reports_count": 23,
         "last_report_at": "2026-10-17T11:25:55Z"
@@ -12392,7 +12406,7 @@
         "station_id": "70000001022055324",
         "fuel_type": "AI_98",
         "price": 99.99,
-        "updated_at": "2026-12-06T20:15:24Z"
+        "updated_at": "2026-12-07T02:15:30Z"
       }
     ],
     "recent_reports": []
@@ -12426,7 +12440,7 @@
       {
         "station_id": "2956015536644066",
         "fuel_type": "AI_95",
-        "available": false,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 76,
@@ -12435,7 +12449,7 @@
       {
         "station_id": "2956015536644066",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": false,
         "queue_level": "UP_TO_25",
         "limit_liters": 0,
         "reports_count": 73,
@@ -12444,7 +12458,7 @@
       {
         "station_id": "2956015536644066",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 58,
@@ -12454,25 +12468,25 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536644066",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536644066",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "2956015536644066",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       }
     ],
     "recent_reports": []
@@ -12540,19 +12554,19 @@
         "station_id": "70000001007211189",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "70000001007211189",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       },
       {
         "station_id": "70000001007211189",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:29Z"
       }
     ],
     "recent_reports": []
@@ -12566,7 +12580,7 @@
       "address": "Казань, М-7 812 километр, 3",
       "lat": 55.903825,
       "lng": 49.189177,
-      "last_transaction_at": "2026-12-06T20:00:56Z",
+      "last_transaction_at": "2026-12-07T02:20:46Z",
       "created_at": "2026-07-10T15:39:59.872613Z",
       "updated_at": "2026-12-06T19:09:15.015541Z",
       "has_shop": true,
@@ -12695,7 +12709,7 @@
     "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956016536555705",
@@ -12770,7 +12784,7 @@
       {
         "station_id": "2956015536711429",
         "fuel_type": "AI_92",
-        "available": false,
+        "available": null,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 28,
@@ -12799,31 +12813,31 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 40,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956015536711429",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536711429",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536711429",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536711429",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -12898,25 +12912,25 @@
         "station_id": "70000001007255558",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "70000001007255558",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "70000001007255558",
         "fuel_type": "DT",
         "price": 85,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       },
       {
         "station_id": "70000001007255558",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:34Z"
+        "updated_at": "2026-12-07T02:15:34Z"
       }
     ],
     "recent_reports": []
@@ -12961,7 +12975,7 @@
       "address": "Высокая Гора (Высокогорское СП, Высокогорский район), Большая Красная улица, 1и",
       "lat": 55.9026,
       "lng": 49.29671,
-      "last_transaction_at": "2026-12-06T20:45:01Z",
+      "last_transaction_at": "2026-12-07T00:37:41Z",
       "created_at": "2026-07-10T15:36:48.37341Z",
       "updated_at": "2026-12-06T19:09:13.721013Z",
       "has_shop": true,
@@ -13011,25 +13025,25 @@
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
-    "queue_level": "UP_TO_25",
+    "queue_level": "NONE",
     "prices": [
       {
         "station_id": "2956016536957683",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956016536957683",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956016536957683",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:33Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -13043,7 +13057,7 @@
       "address": "Высокая Гора (Высокогорское СП, Высокогорский район), Большая Красная улица, 1д",
       "lat": 55.903467,
       "lng": 49.296196,
-      "last_transaction_at": "2026-12-06T20:06:32Z",
+      "last_transaction_at": "2026-12-07T01:39:22Z",
       "created_at": "2026-07-10T15:36:48.438418Z",
       "updated_at": "2026-12-06T19:09:15.666102Z",
       "has_shop": true,
@@ -13098,7 +13112,7 @@
         "last_report_at": "2026-09-09T20:57:29Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -13107,25 +13121,25 @@
         "station_id": "2956015536874073",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536874073",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536874073",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536874073",
         "fuel_type": "GAS",
         "price": 45.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -13229,7 +13243,7 @@
       {
         "station_id": "2956015537226104",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 15,
@@ -13238,7 +13252,7 @@
       {
         "station_id": "2956015537226104",
         "fuel_type": "DT",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 19,
@@ -13263,25 +13277,25 @@
         "station_id": "2956015537226104",
         "fuel_type": "AI_98",
         "price": 97.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015537226104",
         "fuel_type": "AI_92",
         "price": 65.4,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015537226104",
         "fuel_type": "DT",
         "price": 78.4,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       },
       {
         "station_id": "2956015537226104",
         "fuel_type": "GAS",
         "price": 43.8,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:36Z"
       }
     ],
     "recent_reports": []
@@ -13341,7 +13355,7 @@
         "last_report_at": "2026-11-25T17:11:44Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -13350,19 +13364,19 @@
         "station_id": "70000001043594341",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       },
       {
         "station_id": "70000001043594341",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       },
       {
         "station_id": "70000001043594341",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:32Z"
+        "updated_at": "2026-12-07T02:15:41Z"
       }
     ],
     "recent_reports": []
@@ -13466,7 +13480,7 @@
       "address": "Казань, М-7 840 километр, 3",
       "lat": 55.722511,
       "lng": 49.458863,
-      "last_transaction_at": "2026-12-06T19:15:29Z",
+      "last_transaction_at": "2026-12-07T02:01:10Z",
       "created_at": "2026-07-10T15:39:59.206421Z",
       "updated_at": "2026-12-02T19:08:23.305344Z",
       "has_shop": true,
@@ -13527,25 +13541,25 @@
         "station_id": "70000001101972281",
         "fuel_type": "AI_95",
         "price": 72.99,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "70000001101972281",
         "fuel_type": "AI_92",
         "price": 70.99,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "70000001101972281",
         "fuel_type": "DT",
         "price": 77.99,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       },
       {
         "station_id": "70000001101972281",
         "fuel_type": "GAS",
         "price": 44.99,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:40Z"
       }
     ],
     "recent_reports": []
@@ -13826,7 +13840,7 @@
       "address": "Казань, Залесная улица, 2в",
       "lat": 55.846281,
       "lng": 48.916241,
-      "last_transaction_at": "2026-12-06T20:38:16Z",
+      "last_transaction_at": "2026-12-07T02:20:02Z",
       "created_at": "2026-07-10T15:39:58.445083Z",
       "updated_at": "2026-12-06T19:09:14.482222Z",
       "has_shop": true,
@@ -13849,7 +13863,7 @@
       {
         "station_id": "2956015536648079",
         "fuel_type": "AI_98",
-        "available": null,
+        "available": true,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 249,
@@ -13927,7 +13941,7 @@
       "address": "Казань, Р-241 6 километр, 1 к1",
       "lat": 55.713159,
       "lng": 48.878907,
-      "last_transaction_at": "2026-12-06T20:30:43Z",
+      "last_transaction_at": "2026-12-07T01:58:57Z",
       "created_at": "2026-07-10T15:40:00.151772Z",
       "updated_at": "2026-12-06T19:09:21.736603Z",
       "has_shop": true,
@@ -13958,7 +13972,7 @@
       {
         "station_id": "70000001046320748",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 0,
         "reports_count": 25,
@@ -13992,25 +14006,25 @@
         "station_id": "70000001046320748",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "70000001046320748",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "70000001046320748",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       },
       {
         "station_id": "70000001046320748",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:27Z"
+        "updated_at": "2026-12-07T02:15:38Z"
       }
     ],
     "recent_reports": []
@@ -14024,7 +14038,7 @@
       "address": "Казань, М-7 843 километр, 1",
       "lat": 55.717736,
       "lng": 49.492711,
-      "last_transaction_at": "2026-12-06T19:05:14Z",
+      "last_transaction_at": "2026-12-07T01:38:36Z",
       "created_at": "2026-07-10T15:39:58.082193Z",
       "updated_at": "2026-12-06T19:09:16.824743Z",
       "has_shop": true,
@@ -14090,34 +14104,34 @@
         "last_report_at": "2026-09-21T03:19:46Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "2956015537172068",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       },
       {
         "station_id": "2956015537172068",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       },
       {
         "station_id": "2956015537172068",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       },
       {
         "station_id": "2956015537172068",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:29Z"
+        "updated_at": "2026-12-07T02:15:42Z"
       }
     ],
     "recent_reports": []
@@ -14217,7 +14231,7 @@
         "last_report_at": "2026-12-04T19:51:34Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -14226,19 +14240,19 @@
         "station_id": "2956015536551809",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551809",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536551809",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:24Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -14308,19 +14322,19 @@
         "station_id": "2956015536749692",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536749692",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       },
       {
         "station_id": "2956015536749692",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:35Z"
+        "updated_at": "2026-12-07T02:15:35Z"
       }
     ],
     "recent_reports": []
@@ -14457,7 +14471,7 @@
       "address": "Сокуры (Сокуровское СП, Лаишевский район), Казань-Оренбург 29 километр, 1",
       "lat": 55.612674,
       "lng": 49.408036,
-      "last_transaction_at": "2026-12-06T17:46:58Z",
+      "last_transaction_at": "2026-12-07T02:01:43Z",
       "created_at": "2026-07-10T15:37:30.418354Z",
       "updated_at": "2026-12-06T19:09:18.240921Z",
       "has_shop": true,
@@ -14522,35 +14536,35 @@
         "last_report_at": "2026-09-28T09:58:06Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "limit_liters": 30,
-    "queue_level": "FROM_25_TO_50",
+    "queue_level": "UP_TO_25",
     "prices": [
       {
         "station_id": "70000001017499953",
         "fuel_type": "AI_95",
         "price": 70.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "70000001017499953",
         "fuel_type": "AI_92",
         "price": 66.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "70000001017499953",
         "fuel_type": "DT",
         "price": 84.9,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "70000001017499953",
         "fuel_type": "GAS",
         "price": 45.5,
-        "updated_at": "2026-12-06T18:15:31Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -14564,7 +14578,7 @@
       "address": "Сокуры (Сокуровское СП, Лаишевский район), Заводская улица, 2",
       "lat": 55.612583,
       "lng": 49.412062,
-      "last_transaction_at": "2026-12-06T20:48:25Z",
+      "last_transaction_at": "2026-12-06T21:08:07Z",
       "created_at": "2026-07-10T15:37:30.431774Z",
       "updated_at": "2026-12-03T18:54:33.599602Z",
       "has_shop": true,
@@ -14610,7 +14624,7 @@
         "last_report_at": "2026-11-01T08:21:50Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -14619,19 +14633,19 @@
         "station_id": "2956015536661862",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536661862",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       },
       {
         "station_id": "2956015536661862",
         "fuel_type": "DT",
         "price": 90,
-        "updated_at": "2026-12-06T18:15:30Z"
+        "updated_at": "2026-12-07T02:15:39Z"
       }
     ],
     "recent_reports": []
@@ -14691,7 +14705,7 @@
         "last_report_at": "2026-12-04T14:17:59Z"
       }
     ],
-    "status": "AVAILABLE",
+    "status": "PARTIALLY_AVAILABLE",
     "closed": false,
     "closed_by_schedule": false,
     "queue_level": "NONE",
@@ -14700,19 +14714,19 @@
         "station_id": "2956015536551803",
         "fuel_type": "AI_95",
         "price": 69.95,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536551803",
         "fuel_type": "AI_92",
         "price": 65.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       },
       {
         "station_id": "2956015536551803",
         "fuel_type": "DT",
         "price": 78.9,
-        "updated_at": "2026-12-06T18:15:28Z"
+        "updated_at": "2026-12-07T02:15:37Z"
       }
     ],
     "recent_reports": []
@@ -14756,7 +14770,7 @@
       {
         "station_id": "2956015536759544",
         "fuel_type": "AI_92",
-        "available": null,
+        "available": false,
         "queue_level": "NONE",
         "limit_liters": 40,
         "reports_count": 10,
